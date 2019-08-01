@@ -8,11 +8,15 @@ MSO Model Help Page: [TextRange object (PowerPoint)](https://docs.microsoft.com/
 
 
 ### Words Method
+Returns a TextRange object that represents the specified subset of text words.
+
 MSO Model Help Page: [TextRange.Words method](https://docs.microsoft.com/en-us/office/vba/api/powerpoint.textrange.words)
 
 **Syntax:** _expression_.Words( _Start_, _Length_ )
 
 ### Characters Method
+Returns a TextRange object that represents the specified subset of text characters. For information about counting or looping through the characters in a text range, see the TextRange object.
+
 MSO Model Help Page: [TextRange.Characters method](https://docs.microsoft.com/en-us/office/vba/api/powerpoint.textrange.characters)
 
 **Syntax:** _expression_.Characters( _Start_, _Length_ )
