@@ -19,7 +19,7 @@ Powerpoint = win32.Dispatch("PowerPoint.Application")
 Powerpoint.Visible = True
 Presentation = Powerpoint.Presentations.Open(r'path/to/filename.pptx')
 ```
-There are several more permutation, but the methods above should get you started and able to play around with some code.
+There are several more options available, but the basic methods above should get you started and able to play around with some code.
 
 # Topics
 * ## [Working with Text](wiki/Working-with-Text)
