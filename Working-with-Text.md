@@ -9,8 +9,7 @@ Use the HasTextFrame property to determine if an object has a TextFrame.
 ```Python
 PPT.ActiveWindow.Selection.ShapeRange.HasTextFrame 
 ```
-This expression will return either an msoTrue or msoFalse constant value.  In this case msoTrue is equal to -1, which means the shape/object has a TextFrame 
-
+This expression will return either an **msoTrue** or **msoFalse** constant value.  In this case **msoTrue** is equal to **-1**, which means the shape/object has a TextFrame, and **msoFalse** is equal to **0** if the shape does not have a TextFrame.
 
 ## TextFrame Object Hierarchy
 * TextFrame
