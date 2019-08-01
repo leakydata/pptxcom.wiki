@@ -1,3 +1,9 @@
+# The Microsoft Office Object Model (PowerPoint)
+* ## TextFrame object
+* ## TextRange object
+  * ### TextRange.Characters method
+
+
 The TextFrame object contains text and it's formatting data.
 
 ## HasTextFrame - Can the Shape object even hold text? 
