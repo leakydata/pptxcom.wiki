@@ -26,6 +26,8 @@ MSO Model Help Page [TextRange object](https://docs.microsoft.com/en-us/office/v
 ### Characters Method
 MSO Model Help Page: [TextRange.Characters method](https://docs.microsoft.com/en-us/office/vba/api/powerpoint.textrange.characters)
 
+**Syntax:** _expression_.Characters( _Start_, _Length_ )
+
 Change the first 5 characters of text in a string to Bold
 ```Python
 PPT.ActiveWindow.Selection.ShapeRange.TextFrame.TextRange.Characters(1, 5).Font.Bold = True
