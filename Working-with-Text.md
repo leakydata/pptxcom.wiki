@@ -28,6 +28,10 @@ MSO Model Help Page: [TextRange.Characters method](https://docs.microsoft.com/en
 
 **Syntax:** _expression_.Characters( _Start_, _Length_ )
 
+Output the first 10 characters of text in a TextFrame object, starting at 0 and grabbing a length of 10 characters from that point on.
+```Python
+PPT.ActiveWindow.Selection.ShapeRange.TextFrame.TextRange.Characters(0,10).Text
+```
 Change the first 5 characters of text in a string to Bold
 ```Python
 PPT.ActiveWindow.Selection.ShapeRange.TextFrame.TextRange.Characters(1, 5).Font.Bold = True
