@@ -1,5 +1,5 @@
 # The Microsoft Office Object Model (PowerPoint)
-* ## [TextFrame object](wiki/TextFrame)
+* ## [TextFrame object](TextFrame)
 * ## TextRange object
   * ### TextRange.Characters method
 
