@@ -14,6 +14,11 @@ MSO Model Help Page: [TextRange.Words method](https://docs.microsoft.com/en-us/o
 
 **Syntax:** _expression_.Words( _Start_, _Length_ )
 
+Output the first 3 words of text in a TextFrame
+```Python
+PPT.ActiveWindow.Selection.ShapeRange.TextFrame.TextRange.Words(0,3).Text
+```
+
 ### Characters Method
 Returns a TextRange object that represents the specified subset of text characters. For information about counting or looping through the characters in a text range, see the TextRange object.
 
