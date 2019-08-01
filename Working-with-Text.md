@@ -17,14 +17,14 @@ This expression will return either an **msoTrue** or **msoFalse** constant value
 * * TextRange
 
 ## TextRange
-Microsoft Object Model [TextRange object](https://docs.microsoft.com/en-us/office/vba/api/powerpoint.textrange)
+MSO Model Help Page [TextRange object](https://docs.microsoft.com/en-us/office/vba/api/powerpoint.textrange)
 
 ## Formatting Text
 
 ## Formatting Parts or Sections of Text Only
 
 ### Characters Method
-Microsoft Office Object Model Help Page: [TextRange.Characters method](https://docs.microsoft.com/en-us/office/vba/api/powerpoint.textrange.characters)
+MSO Model Help Page: [TextRange.Characters method](https://docs.microsoft.com/en-us/office/vba/api/powerpoint.textrange.characters)
 
 Change the first 5 characters of text in a string to Bold
 ```Python
