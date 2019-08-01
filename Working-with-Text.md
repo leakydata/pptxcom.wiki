@@ -11,10 +11,29 @@ PPT.ActiveWindow.Selection.ShapeRange.HasTextFrame
 ```
 This expression will return either an **msoTrue** or **msoFalse** constant value.  In this case **msoTrue** is equal to **-1**, which means the shape/object has a TextFrame, and **msoFalse** is equal to **0** if the shape does not have a TextFrame.
 
+
 ## TextFrame Object Hierarchy
 * TextFrame
 * * TextRange
 
 ## TextRange
 Microsoft Object Model [TextRange object](https://docs.microsoft.com/en-us/office/vba/api/powerpoint.textrange)
-## Font
+
+## Formatting Text
+
+## Formatting Parts or Sections of Text Only
+
+### Characters Method
+
+Change the first 5 characters of text in a string to Bold
+```Python
+PPT.ActiveWindow.Selection.ShapeRange.TextFrame.TextRange.Characters(1, 5).Font.Bold = True
+```
+Check if selected text characters are Bold. -1 if they are all Bold & -2 if they are all not Bold
+```Python
+PPT.ActiveWindow.Selection.ShapeRange.TextFrame.TextRange.Characters(1, 4).Font.Bold
+```
+Change the color of the text
+```Python
+PPT.ActiveWindow.Selection.ShapeRange.TextFrame.TextRange.Characters(15, 25).Font.Color.RGB = rgb_to_hex((255, 127, 255))
+```
