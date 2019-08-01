@@ -1,6 +1,6 @@
 The TextFrame object contains text and it's formatting data.
 
-## HasTextFrame - can the Shape object hold text 
+## HasTextFrame - Can the Shape object even hold text? 
 
 MS Object Model Help Page: [HasTextFrame](https://docs.microsoft.com/en-us/office/vba/api/powerpoint.shape.hastextframe)
 Returns whether the specified shape has a text frame. Read-only.
