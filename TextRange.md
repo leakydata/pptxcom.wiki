@@ -32,11 +32,11 @@ starting at 0 and grabbing a length of 10 characters from that point on.
 ```Python
 PPT.ActiveWindow.Selection.ShapeRange.TextFrame.TextRange.Characters(0,10).Text
 ```
-**Change the first 5 characters of text in a string to Bold:**
+**Change the first 5 characters of text in a string to bold:**
 ```Python
 PPT.ActiveWindow.Selection.ShapeRange.TextFrame.TextRange.Characters(1, 5).Font.Bold = True
 ```
-**Check if selected text characters are Bold:**
+**Check if selected text characters are bold:**
 -1 if they are all Bold & -2 if they are all not bold
 ```Python
 PPT.ActiveWindow.Selection.ShapeRange.TextFrame.TextRange.Characters(1, 4).Font.Bold
@@ -46,6 +46,9 @@ PPT.ActiveWindow.Selection.ShapeRange.TextFrame.TextRange.Characters(1, 4).Font.
 PPT.ActiveWindow.Selection.ShapeRange.TextFrame.TextRange.Characters(15, 25).Font.Color.RGB = rgb_to_hex((255, 127, 255))
 ```
 ### ChangeCase method
+Changes the case of the specified text.
+
+**Syntax:** _expression_.ChangeCase( _Type_ )
 
 **Change the case of the text:**
 ```Python
