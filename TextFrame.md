@@ -1,4 +1,11 @@
+## TextFrame
 The TextFrame object contains text and it's formatting data.
+
+MSO Model Help Page: [TextFrame object](https://docs.microsoft.com/en-us/office/vba/api/powerpoint.textframe)
+
+## TextFrame Object Hierarchy
+* TextFrame
+  * [TextRange](TextRange)
 
 ## HasTextFrame - Can the Shape object even hold text? 
 
@@ -11,3 +18,7 @@ PPT.ActiveWindow.Selection.ShapeRange.HasTextFrame
 ```
 This expression will return either an **msoTrue** or **msoFalse** constant value.  In this case **msoTrue** is equal to **-1**, which means the shape/object has a TextFrame, and **msoFalse** is equal to **0** if the shape does not have a TextFrame.
 
+
+## Formatting Text
+
+## Formatting Parts or Sections of Text Only
