@@ -37,7 +37,9 @@ PPT.ActiveWindow.Selection.ShapeRange.TextFrame.TextRange.Characters(0,10).Text
 PPT.ActiveWindow.Selection.ShapeRange.TextFrame.TextRange.Characters(1, 5).Font.Bold = True
 ```
 **Check if selected text characters are bold:**
--1 if they are all Bold & -2 if they are all not bold
+* `-1` if they are all bold
+* `-2` if they are all not bold
+
 ```Python
 PPT.ActiveWindow.Selection.ShapeRange.TextFrame.TextRange.Characters(1, 4).Font.Bold
 ```
@@ -48,9 +50,12 @@ PPT.ActiveWindow.Selection.ShapeRange.TextFrame.TextRange.Characters(15, 25).Fon
 ### ChangeCase method
 Changes the case of the specified text.
 
+MSO Model Help Page: [TextRange.ChangeCase method](https://docs.microsoft.com/en-us/office/vba/api/powerpoint.textrange.changecase)
+
 **Syntax:** _expression_.ChangeCase( _Type_ )
 
 **Change the case of the text:**
+* `3` for uppercase
 ```Python
 PPT.ActiveWindow.Selection.ShapeRange.TextFrame.TextRange.ChangeCase(3)
 ```
