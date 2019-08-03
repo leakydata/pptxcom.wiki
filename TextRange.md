@@ -42,3 +42,16 @@ Change the color of the text
 ```Python
 PPT.ActiveWindow.Selection.ShapeRange.TextFrame.TextRange.Characters(15, 25).Font.Color.RGB = rgb_to_hex((255, 127, 255))
 ```
+
+Change the case of the text
+```Python
+PPT.ActiveWindow.Selection.ShapeRange.TextFrame.TextRange.ChangeCase(3)
+```
+|Case Type|Case Integer Value|Description|
+| ------------- |:-------------:| -----:|
+|ppCaseSentence |1 	|Change to lowercase.|
+|ppCaseLower 	|2 	|Change to lowercase.|
+|ppCaseUpper 	|3 	|Change to uppercase.|
+|ppCaseTitle 	|4 	|Change to title case.|
+|ppCaseToggle 	|5 	|Toggle the casing.|
+
