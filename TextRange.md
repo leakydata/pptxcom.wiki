@@ -53,5 +53,5 @@ PPT.ActiveWindow.Selection.ShapeRange.TextFrame.TextRange.ChangeCase(3)
 |ppCaseLower 	|2 	|Change to lowercase.|
 |ppCaseUpper 	|3 	|Change to uppercase.|
 |ppCaseTitle 	|4 	|Change to title case.|
-|ppCaseToggle 	|5 	|Toggle the casing.|
+|ppCaseToggle 	|5 	|Toggle between upper and lower casing.|
 
