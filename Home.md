@@ -11,7 +11,7 @@ import win32com.client as win32
 PPT = win32.GetActiveObject("PowerPoint.Application")
 ```
 
-Open an existing PowerPoint file and create a PowerPoint Presentation object from that:
+**Open an existing PowerPoint file and create a PowerPoint Presentation object from that:**
 ```Python
 import win32com.client as win32
 
@@ -22,7 +22,7 @@ Presentation = Powerpoint.Presentations.Open(r'path/to/filename.pptx')
 There are several more options available, but the basic methods above should get you started and able to play around with some code.
 
 # Topics
-* ## [Working with Text](wiki/Working-with-Text)
+* #### [Working with Text](wiki/Working-with-Text)
 
 ## Future Topics:
 * Working with Shapes
