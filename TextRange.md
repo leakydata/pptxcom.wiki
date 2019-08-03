@@ -5,6 +5,7 @@ MSO Model Help Page: [TextRange object (PowerPoint)](https://docs.microsoft.com/
 ## Useful Methods
 * TextRange.Words method
 * TextRange.Characters method
+* TextRange.ChangeCase method
 
 
 ### Words Method
@@ -44,6 +45,7 @@ PPT.ActiveWindow.Selection.ShapeRange.TextFrame.TextRange.Characters(1, 4).Font.
 ```Python
 PPT.ActiveWindow.Selection.ShapeRange.TextFrame.TextRange.Characters(15, 25).Font.Color.RGB = rgb_to_hex((255, 127, 255))
 ```
+### ChangeCase method
 
 **Change the case of the text:**
 ```Python
