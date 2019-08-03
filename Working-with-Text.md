@@ -20,7 +20,7 @@ This expression will return either an **msoTrue** or **msoFalse** constant value
 
 ## TextFrame Object Hierarchy
 * TextFrame
-* * TextRange
+  * [TextRange](TextRange)
 
 ## TextRange
 MSO Model Help Page [TextRange object](https://docs.microsoft.com/en-us/office/vba/api/powerpoint.textrange)
