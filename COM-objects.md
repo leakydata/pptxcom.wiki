@@ -9,3 +9,4 @@ Python programs use the win32com.client.Dispatch() method to create COM objects 
 import win32com.client
 pt = win32com.client.Dispatch("PowerPoint.Application")
 ```
+Python programs that need to use COM interfaces use client-side COM, while Python programs that implement COM interfaces use server-side COM.
