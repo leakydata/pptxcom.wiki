@@ -50,9 +50,34 @@ MSO Model Help Page: [Slide object](https://docs.microsoft.com/en-us/office/vba/
 * HasNotesPage
 * HeadersFooters
 * Hyperlinks
-* Layout
+
+### Layout  
+Returns or sets a [PpSlideLayout](https://github.com/leakydata/pptxcom/blob/master/docs/constants/PpSlideLayout.md) constant that represents the slide layout. Read/write.
+
+MSO Model Help: [Slide.Layout property](https://docs.microsoft.com/en-us/office/vba/api/powerpoint.slide.layout)  
+  
+```Python
+# Get the constant value of a slide's layout
+PPT.ActivePresentation.Slides(1).Layout # returns 32, which is the PpSlideLayout
+```
+
 * Master
-* Name
+
+### Name
+When a slide is inserted into a presentation, Microsoft PowerPoint automatically assigns it a name in the form Slide n, where n is an integer that represents the order in which the slide was created in the presentation.
+
+For example, the first slide inserted into a presentation is automatically named Slide1. If you copy a slide from one presentation to another, the slide loses the name it had in the first presentation and is automatically assigned a new name in the second presentation. A slide range must contain exactly one slide. Read/write String.
+
+MSO Model Help: [Slide.Name property](https://docs.microsoft.com/en-us/office/vba/api/powerpoint.slide.name)  
+
+```Python
+# Get a slide's Name:
+PPT.ActivePresentation.Slides(1).Name # returns 'Slide1'
+
+# Change the slide's Name:
+PPT.ActivePresentation.Slides(1).Name = "NewSlideName"
+```
+
 * NotesPage
 * Parent
 * PrintSteps
