@@ -1,1 +1,3 @@
-## SlideRange
+## SlideRange Object Hierarchy
+* Shapes
+  * Shape
