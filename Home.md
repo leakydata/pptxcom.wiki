@@ -7,17 +7,16 @@ There are several ways to do this.
 
 **Declare a PowerPoint Application object from the currently active PowerPoint instance:**
 ```Python
-import win32com.client as win32
-PPT = win32.GetActiveObject("PowerPoint.Application")
+import pptxcom as pt
+
+PPT = pt.active_app()
 ```
 
 **Open an existing PowerPoint file and create a PowerPoint Presentation object from that:**
 ```Python
-import win32com.client as win32
+import pptxcom as pt
 
-Powerpoint = win32.Dispatch("PowerPoint.Application")
-Powerpoint.Visible = True
-Presentation = Powerpoint.Presentations.Open(r'path/to/filename.pptx')
+Pres = pt.active_pres(r'path/to/filename.pptx')
 ```
 There are several more options available, but the basic methods above should get you started and able to play around with some code.
 
